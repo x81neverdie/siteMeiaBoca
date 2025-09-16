@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Regitro de Membro</title>
+
+  
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  
+  <header>
+    
+<div class="top-bar">
+  <h1>Registre-se em nosso site!</h1>
+
+  <div class="faq-hover">
+    <span class="faq-label">FAQ</span>
+    <a href="#" class="faq-tooltip">Nosso FAQ</a>
+  </div>
+</div>
+
+    <div class="menu-dropdown">
+      <span class="material-icons" id="menu-icon">menu</span>
+      <div class="menu-opcoes">
+        <a href="#">Ajuda</a>
+        <a href="#">Contato</a>
+        <a href="#">Sobre</a>
+      </div>
+    </div>
+  </header>
+
+ <!--area de ajuda-->
+  <div class="form-container">
+    <h2>Registre-se!</h2>
+
+    <form>
+      <label for="nome">Nome:</label>
+      <input type="text" id="nome" name="nome" required>
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="senha">Senha:</label>
+      <input type="password" id="senha" name="senha" required>
+
+      <label for="confirmarSenha">Confirmar senha:</label>
+      <input type="password" id="confirmarSenha" name="confirmarSenha" required>
+
+      <button type="submit">Registrar</button>
+    </form>
+
+  
+    <div class="admin-access">
+      <div class="admin-box">
+        <p><strong>É administrador?</strong></p>
+        <button onclick="window.location.href='admin.html'">
+          Acesso Administrativo
+        </button>
+      </div>
+    </div>
+
+   
+    <div class="ajuda">
+      <h3>Necessita de suporte?</h3>
+      <p>Está passando por alguma dificuldade em realção do registro ou algo do tipo? Entre em contato como o nosso suporte por meio dos dados fornecidos.</p>
+      <p>Email de suporte: <a href="mailto:suporte@gov.br">suporte@gov.br</a></p>
+    </div>
+  </div>
+
+</body>
+</html>

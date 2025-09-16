@@ -1,0 +1,253 @@
+/* RESET GERAL */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+input {
+  caret-color: transparent;
+}
+
+/* CORPO COM FUNDO GRADIENTE (ROXO E PRETO) */
+body {
+  height: 100vh;
+  background: linear-gradient(135deg, #2e003e 0%, #000000 100%);
+  font-family: Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: white;
+}
+
+/* MENU NO TOPO */
+header {
+  width: 100%;
+  padding: 20px;
+  display: flex;
+  justify-content: flex-start;
+  position: relative;
+  z-index: 10;
+}
+
+.menu-dropdown {
+  position: relative;
+}
+
+#menu-icon {
+  font-size: 28px;
+  cursor: pointer;
+}
+
+/* MENU SUSPENSO */
+.menu-opcoes {
+  display: none;
+  position: absolute;
+  top: 35px;
+  left: 0;
+  background-color: rgba(0, 0, 0, 0.8);
+  border: 1px solid #555;
+  border-radius: 6px;
+  min-width: 140px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  z-index: 100;
+}
+
+.menu-opcoes a {
+  display: block;
+  padding: 10px;
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.menu-opcoes a:hover {
+  background-color: #3f0071;
+}
+
+/* MOSTRAR MENU AO PASSAR O MOUSE */
+.menu-dropdown:hover .menu-opcoes {
+  display: block;
+}
+
+/* TOPO COM TÍTULO E FAQ */
+.top-bar {
+  width: 100%;
+  max-width: 1000px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 30px 0;
+  color: white;
+}
+
+.top-bar h1 {
+  font-size: 28px;
+  font-weight: bold;
+  color: white;
+  text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.4);
+}
+
+/* FAQ que aparece ao passar o mouse */
+.faq-hover {
+  position: relative;
+  cursor: pointer;
+}
+
+.faq-label {
+  font-size: 16px;
+  color: #a78bfa;
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+.faq-tooltip {
+  display: none;
+  position: absolute;
+  top: 25px;
+  right: 0;
+  background-color: rgba(255, 255, 255, 0.08);
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+  backdrop-filter: blur(5px);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+  white-space: nowrap;
+  z-index: 10;
+}
+
+/* Mostrar ao passar o mouse */
+.faq-hover:hover .faq-tooltip {
+  display: block;
+}
+
+.form-container {
+  background-color: rgba(255, 255, 255, 0.05);
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.4);
+  width: 100%;
+  max-width: 900px; /* largura aumentada */
+  margin-top: 30px;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: white;
+}
+
+
+form label {
+  display: block;
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+form input {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border: 1px solid #aaa;
+  border-radius: 4px;
+  background-color: rgba(255, 255, 255, 0.1);
+  color: white;
+}
+
+form input::placeholder {
+  color: #ccc;
+}
+
+form button {
+  width: 100%;
+  margin-top: 20px;
+  padding: 10px;
+  background-color: #7c4dff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+form button:hover {
+  background-color: #651fff;
+}
+
+/* ÁREA ADMINISTRATIVA CIRCULAR */
+.admin-access {
+  text-align: center;
+  margin-top: 30px;
+}
+
+.admin-box {
+  display: inline-block;
+  padding: 20px;
+  border: 3px dashed #a78bfa;
+  border-radius: 50%;
+  width: 200px;
+  height: 200px;
+  vertical-align: middle;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: rgba(255, 255, 255, 0.03);
+  color: white;
+}
+
+.admin-box p {
+  font-weight: bold;
+}
+
+.admin-box button {
+  margin-top: 10px;
+  background: transparent;
+  border: 1px solid #a78bfa;
+  padding: 8px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  color: #a78bfa;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.admin-box button:hover {
+  background-color: #a78bfa;
+  color: black;
+}
+
+/* ÁREA DE AJUDA */
+.ajuda {
+  margin-top: 30px;
+  padding: 15px;
+  background-color: rgba(255, 255, 255, 0.06);
+  border-left: 4px solid #7c4dff;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.ajuda h3 {
+  margin-bottom: 10px;
+}
+
+.ajuda a {
+  color: #a78bfa;
+  text-decoration: none;
+}
+
+.ajuda a:hover {
+  text-decoration: underline;
+}
+
+/* RESPONSIVO BÁSICO */
+@media (max-width: 480px) {
+  .form-container {
+    padding: 20px;
+    margin: 20px;
+  }
+
+  .admin-box {
+    width: 160px;
+    height: 160px;
+  }
+}
